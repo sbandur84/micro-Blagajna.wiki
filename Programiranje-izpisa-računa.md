@@ -4,8 +4,8 @@ Osnovno:
 `ticket.printId() // Številka računa`
 `ticket.getHostname() // Terminal`
 Stranka
-`ticket.getCustomer() // Stranka`
-`customer.printName() // Ime stranke`
+`ticket.getCustomer() // Stranka
+customer.printName() // Ime stranke`
 `customer.printTaxId() // Davčna številka`
 `customer.printAddress() // Naslov`
 `customer.getPostal() // Poštna številka`
