@@ -1,9 +1,9 @@
-## Osnovne lastnosti računa:   
-Spremenljivka v izpisu: **ticket**   
-Osnovno:   
+## Osnovne lastnosti računa:    
+Spremenljivka v izpisu: ## **ticket**   
+### Osnovno:   
 `ticket.printId() // Številka računa`   
 `ticket.getHostname() // Terminal`   
-Stranka   
+### Stranka   
 `ticket.getCustomer() // Stranka`   
 `customer.printName() // Ime stranke`   
 `customer.printTaxId() // Davčna številka`   
