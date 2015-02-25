@@ -5,7 +5,7 @@ Osnovno:
 `ticket.getHostname() // Terminal`   
 Stranka   
 `ticket.getCustomer() // Stranka`   
-customer.printName() // Ime stranke`   
+`customer.printName() // Ime stranke`   
 `customer.printTaxId() // Davčna številka`   
 `customer.printAddress() // Naslov`   
 `customer.getPostal() // Poštna številka`   
